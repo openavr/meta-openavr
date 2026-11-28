@@ -12,8 +12,7 @@ SRC_URI = " \
     file://mosquitto-volatiles.conf \
 "
 
-S = "${WORKDIR}/sources"
-UNPACKDIR = "${S}"
+S = "${UNPACKDIR}"
 
 do_install() {
     install -d ${D}${sysconfdir}/mosquitto/conf.d

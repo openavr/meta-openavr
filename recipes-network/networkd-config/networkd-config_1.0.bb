@@ -11,8 +11,7 @@ SRC_URI = " \
     file://75-http.dnssd \
 "
 
-S = "${WORKDIR}/sources"
-UNPACKDIR = "${S}"
+S = "${UNPACKDIR}"
 
 do_install() {
     install -m 0755 -d ${D}${systemd_unitdir}/network
