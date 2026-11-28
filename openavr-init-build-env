@@ -11,7 +11,7 @@ fi
 
 unset BB_ENV_EXTRAWHITE
 
-OE_ENV_SCRIPT="./oe/poky/oe-init-build-env"
+OE_ENV_SCRIPT="./oe/oe-core/oe-init-build-env"
 
 if [ -f ${OE_ENV_SCRIPT} ]
 then
